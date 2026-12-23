@@ -113,7 +113,7 @@ uname -n
 ```
 
 # Output:
-![Node Name](images/umane-n.png)
+![Node Name](images/uname-n.png)
 
 ```bash
 # 15. Display given text
